@@ -7,7 +7,7 @@ const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat
 
 export const metadata: Metadata = {
   title: "PlanWanderly",
-  description: "Developed by Sarthak Vitmal",
+  description: "Developed by Sakshi Ghanekar",
 };
 
 export default function RootLayout({

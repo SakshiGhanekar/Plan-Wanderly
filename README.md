@@ -32,7 +32,7 @@ Cloud Voyage is a **Next.js** and **Google Gemini AI**-powered application desig
 ### Installation
 ```sh
 # Clone the repository
-git clone https://github.com/sarthakvitmal/cloud-voyage.git
+git clone https://github.com/sakshighanekar/planwanderly.git
 cd cloud-voyage
 
 # Install dependencies
@@ -96,10 +96,6 @@ We welcome contributions! Feel free to fork the repo, open issues, or submit pul
 ## 📜 License
 MIT License
 
-## 📬 Contact
-- **GitHub:** [sarthakvitmal](https://github.com/sarthakvitmal)
-- **LinkedIn:** [Sarthak Vitmal](https://www.linkedin.com/in/sarthakvitmal)
-- **Email:** sarthakvitmal@example.com
 
 
 

@@ -501,38 +501,17 @@ const CloudVoyageLandingPage: React.FC = () => {
           </div>
           <div>
             <h3 className="text-xl font-bold mb-4">Contact Us</h3>
-            <p className="text-gray-400 mb-2">Email: sarthak.vitmal.dev@gmail.com</p>
+            <p className="text-gray-400 mb-2">Email: sakshighanekardev@gmail.com</p>
             <div className="flex space-x-4">
+      
               <a
-                href="https://www.instagram.com/_itzz_sarthak__/"
-                className="text-gray-400 hover:text-white transition-colors duration-200"
-              >
-                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    fillRule="evenodd"
-                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
-                    clipRule="evenodd"
-                  />
-                </svg>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/sarthak-vitmal/"
+                href="https://www.linkedin.com/in/sakshighanekar/"
                 target="_blank"
                 className="text-gray-400 hover:text-white transition-colors duration-200"
                 rel="noreferrer"
               >
                 <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.286c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.286h-3v-5.357c0-1.285-.025-2.938-1.792-2.938-1.793 0-2.067 1.4-2.067 2.85v5.445h-3v-10h2.88v1.364h.041c.401-.759 1.379-1.56 2.837-1.56 3.032 0 3.601 1.994 3.601 4.588v5.608z" />
-                </svg>
-              </a>
-              <a
-                href="https://sarthakvitmal.vercel.app/"
-                target="_blank"
-                className="text-gray-400 hover:text-white transition-colors duration-200"
-                rel="noreferrer"
-              >
-                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 2a10 10 0 00-10 10 10 10 0 0010 10 10 10 0 0010-10A10 10 0 0012 2zm-1 17.93a8.001 8.001 0 01-5.475-12.58L10 12V4a8.003 8.003 0 016 12.93A7.946 7.946 0 0111 19.93zM14 12a2 2 0 11-4 0 2 2 0 014 0z" />
                 </svg>
               </a>
             </div>
